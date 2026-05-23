@@ -2,10 +2,13 @@
     <div class="panel-heading">
         <div class="row">
             <div class="col-xs-12">
-                <h3 class="panel-title">{{contact?.name}}</h3>
+                <h3 class="panel-title">{{contact.name}}</h3>
             </div>
             <div class="col-xs-4">
-                <img [src]="contact?.imageUrl" alt="{{contact?.name}}" class="img-responsive">
+                <img 
+                [src]="contact.imageUrl" 
+                alt="{{contact.name}}" 
+                class="img-responsive">
             </div>
             <div class="col-xs-6 pull-right">
                 <button class="btn btn-primary" type="button" style="margin-right: 5px;">Edit</button>
@@ -16,8 +19,8 @@
     <div class="panel-body">
         <div class="row">
             <div class="col-xs-12">
-                <p>Email: {{contact?.email}}</p>
-                <p>Phone: {{contact?.phone}}</p>
+                <p>Email: {{contact.email}}</p>
+                <p>Phone: {{contact.phone}}</p>
             </div>
         </div>
     </div>
